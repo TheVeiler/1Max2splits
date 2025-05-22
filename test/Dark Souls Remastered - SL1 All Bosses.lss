@@ -1,0 +1,1088 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Run version="1.7.0">
+  <GameIcon />
+  <GameName>Dark Souls Remastered</GameName>
+  <CategoryName>SL1 All Bosses</CategoryName>
+  <LayoutPath>
+  </LayoutPath>
+  <Metadata>
+    <Run id="" />
+    <Platform usesEmulator="False">
+    </Platform>
+    <Region>
+    </Region>
+    <Variables />
+    <CustomVariables />
+  </Metadata>
+  <Offset>00:00:00</Offset>
+  <AttemptCount>33</AttemptCount>
+  <AttemptHistory>
+    <Attempt id="1" started="05/21/2025 10:54:35" isStartedSynced="True" ended="05/21/2025 11:24:33" isEndedSynced="True" />
+    <Attempt id="2" started="05/21/2025 11:26:55" isStartedSynced="True" ended="05/21/2025 12:14:34" isEndedSynced="True" />
+    <Attempt id="3" started="05/21/2025 12:19:01" isStartedSynced="True" ended="05/21/2025 12:27:36" isEndedSynced="True" />
+    <Attempt id="4" started="05/21/2025 13:56:00" isStartedSynced="True" ended="05/21/2025 14:24:35" isEndedSynced="True" />
+    <Attempt id="5" started="05/21/2025 14:27:42" isStartedSynced="True" ended="05/21/2025 14:49:59" isEndedSynced="True" />
+    <Attempt id="6" started="05/21/2025 14:50:43" isStartedSynced="True" ended="05/21/2025 15:00:15" isEndedSynced="True" />
+    <Attempt id="7" started="05/21/2025 15:00:40" isStartedSynced="True" ended="05/21/2025 15:12:35" isEndedSynced="True" />
+    <Attempt id="8" started="05/21/2025 15:12:55" isStartedSynced="True" ended="05/21/2025 15:14:52" isEndedSynced="True" />
+    <Attempt id="9" started="05/21/2025 15:15:20" isStartedSynced="True" ended="05/21/2025 15:33:53" isEndedSynced="True" />
+    <Attempt id="10" started="05/21/2025 15:34:20" isStartedSynced="True" ended="05/21/2025 15:38:26" isEndedSynced="True" />
+    <Attempt id="11" started="05/21/2025 15:38:50" isStartedSynced="True" ended="05/21/2025 15:51:08" isEndedSynced="True" />
+    <Attempt id="12" started="05/21/2025 15:51:36" isStartedSynced="True" ended="05/21/2025 16:08:59" isEndedSynced="True" />
+    <Attempt id="13" started="05/21/2025 16:09:56" isStartedSynced="True" ended="05/21/2025 16:24:45" isEndedSynced="True" />
+    <Attempt id="14" started="05/21/2025 16:25:25" isStartedSynced="True" ended="05/21/2025 16:56:25" isEndedSynced="True" />
+    <Attempt id="15" started="05/21/2025 16:59:00" isStartedSynced="True" ended="05/21/2025 17:02:42" isEndedSynced="True" />
+    <Attempt id="16" started="05/21/2025 17:03:15" isStartedSynced="True" ended="05/21/2025 17:25:59" isEndedSynced="True" />
+    <Attempt id="17" started="05/21/2025 17:26:22" isStartedSynced="True" ended="05/21/2025 17:56:23" isEndedSynced="True" />
+    <Attempt id="18" started="05/21/2025 18:10:20" isStartedSynced="True" ended="05/21/2025 18:11:45" isEndedSynced="True" />
+    <Attempt id="19" started="05/21/2025 18:12:03" isStartedSynced="True" ended="05/21/2025 18:15:47" isEndedSynced="True" />
+    <Attempt id="20" started="05/21/2025 18:16:14" isStartedSynced="True" ended="05/21/2025 18:24:30" isEndedSynced="True" />
+    <Attempt id="21" started="05/21/2025 18:24:57" isStartedSynced="True" ended="05/21/2025 18:28:40" isEndedSynced="True" />
+    <Attempt id="22" started="05/21/2025 18:29:06" isStartedSynced="True" ended="05/21/2025 18:48:23" isEndedSynced="True" />
+    <Attempt id="23" started="05/21/2025 18:49:28" isStartedSynced="True" ended="05/21/2025 18:53:36" isEndedSynced="True" />
+    <Attempt id="24" started="05/21/2025 18:54:09" isStartedSynced="True" ended="05/21/2025 18:57:50" isEndedSynced="True" />
+    <Attempt id="25" started="05/21/2025 18:58:19" isStartedSynced="True" ended="05/21/2025 19:00:12" isEndedSynced="True" />
+    <Attempt id="26" started="05/21/2025 19:00:44" isStartedSynced="True" ended="05/21/2025 19:05:45" isEndedSynced="True" />
+    <Attempt id="27" started="05/21/2025 19:06:14" isStartedSynced="True" ended="05/21/2025 19:35:34" isEndedSynced="True" />
+    <Attempt id="28" started="05/21/2025 19:37:01" isStartedSynced="True" ended="05/21/2025 20:44:14" isEndedSynced="True" />
+    <Attempt id="29" started="05/21/2025 20:45:35" isStartedSynced="True" ended="05/21/2025 20:48:18" isEndedSynced="True" />
+    <Attempt id="30" started="05/21/2025 20:48:39" isStartedSynced="True" ended="05/21/2025 20:52:42" isEndedSynced="True" />
+    <Attempt id="31" started="05/21/2025 20:53:11" isStartedSynced="True" ended="05/21/2025 20:58:30" isEndedSynced="True" />
+    <Attempt id="32" started="05/21/2025 20:59:55" isStartedSynced="True" ended="05/21/2025 21:53:28" isEndedSynced="True" />
+    <Attempt id="33" started="05/21/2025 21:54:35" isStartedSynced="True" ended="05/21/2025 22:23:57" isEndedSynced="True" />
+  </AttemptHistory>
+  <Segments>
+    <Segment>
+      <Name>Démon du Refuge</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:02:11.1215937</RealTime>
+        <GameTime>00:02:01.8240000</GameTime>
+      </BestSegmentTime>
+      <SegmentHistory>
+        <Time id="1">
+          <RealTime>00:02:27.5288030</RealTime>
+          <GameTime>00:02:07.3600000</GameTime>
+        </Time>
+        <Time id="2">
+          <RealTime>00:02:24.3495005</RealTime>
+          <GameTime>00:02:08.5280000</GameTime>
+        </Time>
+        <Time id="3">
+          <RealTime>00:02:31.0371685</RealTime>
+          <GameTime>00:02:10.8000000</GameTime>
+        </Time>
+        <Time id="4">
+          <RealTime>00:02:14.1521363</RealTime>
+          <GameTime>00:02:04.8000000</GameTime>
+        </Time>
+        <Time id="5">
+          <RealTime>00:02:23.3606634</RealTime>
+          <GameTime>00:02:13.4720000</GameTime>
+        </Time>
+        <Time id="6">
+          <RealTime>00:02:14.0175397</RealTime>
+          <GameTime>00:02:04.4960000</GameTime>
+        </Time>
+        <Time id="7">
+          <RealTime>00:02:17.2359898</RealTime>
+          <GameTime>00:02:07.6480000</GameTime>
+        </Time>
+        <Time id="9">
+          <RealTime>00:02:12.7737558</RealTime>
+          <GameTime>00:02:03.1360000</GameTime>
+        </Time>
+        <Time id="10">
+          <RealTime>00:02:14.9167446</RealTime>
+          <GameTime>00:02:05.2160000</GameTime>
+        </Time>
+        <Time id="11">
+          <RealTime>00:02:16.2440308</RealTime>
+          <GameTime>00:02:06.2880000</GameTime>
+        </Time>
+        <Time id="12">
+          <RealTime>00:02:19.3742528</RealTime>
+          <GameTime>00:02:09.6640000</GameTime>
+        </Time>
+        <Time id="13">
+          <RealTime>00:02:18.5762493</RealTime>
+          <GameTime>00:02:08.8480000</GameTime>
+        </Time>
+        <Time id="14">
+          <RealTime>00:02:14.0622169</RealTime>
+          <GameTime>00:02:04.4320000</GameTime>
+        </Time>
+        <Time id="15">
+          <RealTime>00:02:20.1823855</RealTime>
+          <GameTime>00:02:07.8720000</GameTime>
+        </Time>
+        <Time id="16">
+          <RealTime>00:02:12.8465023</RealTime>
+          <GameTime>00:02:03.1040000</GameTime>
+        </Time>
+        <Time id="17">
+          <RealTime>00:02:18.6643896</RealTime>
+          <GameTime>00:02:08.6720000</GameTime>
+        </Time>
+        <Time id="19">
+          <RealTime>00:02:11.6032925</RealTime>
+          <GameTime>00:02:02.1280000</GameTime>
+        </Time>
+        <Time id="20">
+          <RealTime>00:02:23.8381847</RealTime>
+          <GameTime>00:02:13.9520000</GameTime>
+        </Time>
+        <Time id="21">
+          <RealTime>00:02:11.1215937</RealTime>
+          <GameTime>00:02:01.8240000</GameTime>
+        </Time>
+        <Time id="22">
+          <RealTime>00:02:19.7111607</RealTime>
+          <GameTime>00:02:10.1440000</GameTime>
+        </Time>
+        <Time id="23">
+          <RealTime>00:02:24.9498819</RealTime>
+          <GameTime>00:02:15.1520000</GameTime>
+        </Time>
+        <Time id="24">
+          <RealTime>00:02:11.8448302</RealTime>
+          <GameTime>00:02:02.1920000</GameTime>
+        </Time>
+        <Time id="26">
+          <RealTime>00:02:13.3702428</RealTime>
+          <GameTime>00:02:04.0480000</GameTime>
+        </Time>
+        <Time id="27">
+          <RealTime>00:02:16.9359013</RealTime>
+          <GameTime>00:02:06.8320000</GameTime>
+        </Time>
+        <Time id="28">
+          <RealTime>00:02:17.2768808</RealTime>
+          <GameTime>00:02:07.4560000</GameTime>
+        </Time>
+        <Time id="29">
+          <RealTime>00:02:26.8160360</RealTime>
+          <GameTime>00:02:16.8320000</GameTime>
+        </Time>
+        <Time id="30">
+          <RealTime>00:02:15.7807456</RealTime>
+          <GameTime>00:02:06.3200000</GameTime>
+        </Time>
+        <Time id="31">
+          <RealTime>00:02:16.8497580</RealTime>
+          <GameTime>00:02:07.0400000</GameTime>
+        </Time>
+        <Time id="32">
+          <RealTime>00:02:18.5183828</RealTime>
+          <GameTime>00:02:05.6640000</GameTime>
+        </Time>
+        <Time id="33">
+          <RealTime>00:02:24.0420939</RealTime>
+          <GameTime>00:02:08.8800000</GameTime>
+        </Time>
+      </SegmentHistory>
+    </Segment>
+    <Segment>
+      <Name>Démon Taureau</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:02:25.4926678</RealTime>
+        <GameTime>00:02:17.8880000</GameTime>
+      </BestSegmentTime>
+      <SegmentHistory>
+        <Time id="1">
+          <RealTime>00:02:29.0441739</RealTime>
+          <GameTime>00:02:21.2320000</GameTime>
+        </Time>
+        <Time id="2">
+          <RealTime>00:02:47.0841441</RealTime>
+          <GameTime>00:02:38.5280000</GameTime>
+        </Time>
+        <Time id="3">
+          <RealTime>00:02:40.6595222</RealTime>
+          <GameTime>00:02:32.3680000</GameTime>
+        </Time>
+        <Time id="4">
+          <RealTime>00:02:42.8756613</RealTime>
+          <GameTime>00:02:34.4800000</GameTime>
+        </Time>
+        <Time id="5">
+          <RealTime>00:02:41.2120138</RealTime>
+          <GameTime>00:02:32.8640000</GameTime>
+        </Time>
+        <Time id="6">
+          <RealTime>00:02:32.5275513</RealTime>
+          <GameTime>00:02:24.5920000</GameTime>
+        </Time>
+        <Time id="7">
+          <RealTime>00:02:30.1719787</RealTime>
+          <GameTime>00:02:22.3360000</GameTime>
+        </Time>
+        <Time id="9">
+          <RealTime>00:02:33.2775100</RealTime>
+          <GameTime>00:02:25.3440000</GameTime>
+        </Time>
+        <Time id="11">
+          <RealTime>00:02:40.9537084</RealTime>
+          <GameTime>00:02:32.6560000</GameTime>
+        </Time>
+        <Time id="12">
+          <RealTime>00:02:41.2684472</RealTime>
+          <GameTime>00:02:32.9600000</GameTime>
+        </Time>
+        <Time id="13">
+          <RealTime>00:02:33.9826613</RealTime>
+          <GameTime>00:02:25.9520000</GameTime>
+        </Time>
+        <Time id="14">
+          <RealTime>00:02:36.5443939</RealTime>
+          <GameTime>00:02:28.4320000</GameTime>
+        </Time>
+        <Time id="16">
+          <RealTime>00:02:25.4926678</RealTime>
+          <GameTime>00:02:17.8880000</GameTime>
+        </Time>
+        <Time id="17">
+          <RealTime>00:02:58.2522334</RealTime>
+          <GameTime>00:02:46.4480000</GameTime>
+        </Time>
+        <Time id="20">
+          <RealTime>00:02:32.6272114</RealTime>
+          <GameTime>00:02:24.6560000</GameTime>
+        </Time>
+        <Time id="22">
+          <RealTime>00:02:32.8552549</RealTime>
+          <GameTime>00:02:24.8160000</GameTime>
+        </Time>
+        <Time id="27">
+          <RealTime>00:02:29.6305377</RealTime>
+          <GameTime>00:02:21.7920000</GameTime>
+        </Time>
+        <Time id="28">
+          <RealTime>00:02:32.0621560</RealTime>
+          <GameTime>00:02:24.1280000</GameTime>
+        </Time>
+        <Time id="31">
+          <RealTime>00:02:30.4345915</RealTime>
+          <GameTime>00:02:22.5440000</GameTime>
+        </Time>
+        <Time id="32">
+          <RealTime>00:02:30.6029152</RealTime>
+          <GameTime>00:02:22.7360000</GameTime>
+        </Time>
+        <Time id="33">
+          <RealTime>00:02:27.8451194</RealTime>
+          <GameTime>00:02:20.0160000</GameTime>
+        </Time>
+      </SegmentHistory>
+    </Segment>
+    <Segment>
+      <Name>RTSR (1)</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:04:32.0851294</RealTime>
+        <GameTime>00:04:07.0560000</GameTime>
+      </BestSegmentTime>
+      <SegmentHistory>
+        <Time id="1">
+          <RealTime>00:04:36.4957677</RealTime>
+          <GameTime>00:04:12.3520000</GameTime>
+        </Time>
+        <Time id="2">
+          <RealTime>00:04:52.2075629</RealTime>
+          <GameTime>00:04:20.7200000</GameTime>
+        </Time>
+        <Time id="4">
+          <RealTime>00:04:38.3283329</RealTime>
+          <GameTime>00:04:13.4720000</GameTime>
+        </Time>
+        <Time id="5">
+          <RealTime>00:04:32.0851294</RealTime>
+          <GameTime>00:04:07.0560000</GameTime>
+        </Time>
+        <Time id="7">
+          <RealTime>00:04:41.9891621</RealTime>
+          <GameTime>00:04:17.0880000</GameTime>
+        </Time>
+        <Time id="9">
+          <RealTime>00:04:52.8256440</RealTime>
+          <GameTime>00:04:17.5200000</GameTime>
+        </Time>
+        <Time id="11">
+          <RealTime>00:04:44.8944678</RealTime>
+          <GameTime>00:04:19.2640000</GameTime>
+        </Time>
+        <Time id="12">
+          <RealTime>00:05:00.6773058</RealTime>
+          <GameTime>00:04:27.8560000</GameTime>
+        </Time>
+        <Time id="13">
+          <RealTime>00:04:41.1417025</RealTime>
+          <GameTime>00:04:16.4960000</GameTime>
+        </Time>
+        <Time id="14">
+          <RealTime>00:04:37.3807811</RealTime>
+          <GameTime>00:04:12.5600000</GameTime>
+        </Time>
+        <Time id="16">
+          <RealTime>00:04:37.1542798</RealTime>
+          <GameTime>00:04:12.2080000</GameTime>
+        </Time>
+        <Time id="17">
+          <RealTime>00:04:32.9881913</RealTime>
+          <GameTime>00:04:08.4960000</GameTime>
+        </Time>
+        <Time id="22">
+          <RealTime>00:04:34.3311618</RealTime>
+          <GameTime>00:04:09.3600000</GameTime>
+        </Time>
+        <Time id="27">
+          <RealTime>00:04:39.5699125</RealTime>
+          <GameTime>00:04:14.8480000</GameTime>
+        </Time>
+        <Time id="28">
+          <RealTime>00:04:53.8503972</RealTime>
+          <GameTime>00:04:20.7200000</GameTime>
+        </Time>
+        <Time id="32">
+          <RealTime>00:04:42.8285178</RealTime>
+          <GameTime>00:04:11.3120000</GameTime>
+        </Time>
+        <Time id="33">
+          <RealTime>00:04:37.8202915</RealTime>
+          <GameTime>00:04:13.0720000</GameTime>
+        </Time>
+      </SegmentHistory>
+    </Segment>
+    <Segment>
+      <Name>Gate Skipe</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:01:40.8714698</RealTime>
+        <GameTime>00:01:32.9440000</GameTime>
+      </BestSegmentTime>
+      <SegmentHistory>
+        <Time id="1">
+          <RealTime>00:02:05.8201358</RealTime>
+          <GameTime>00:01:56.8160000</GameTime>
+        </Time>
+        <Time id="2">
+          <RealTime>00:01:53.2133634</RealTime>
+          <GameTime>00:01:45.2960000</GameTime>
+        </Time>
+        <Time id="4">
+          <RealTime>00:02:09.4761521</RealTime>
+          <GameTime>00:01:47.8560000</GameTime>
+        </Time>
+        <Time id="5">
+          <RealTime>00:01:40.8714698</RealTime>
+          <GameTime>00:01:33.5200000</GameTime>
+        </Time>
+        <Time id="9">
+          <RealTime>00:01:49.3132339</RealTime>
+          <GameTime>00:01:41.2320000</GameTime>
+        </Time>
+        <Time id="11">
+          <RealTime>00:01:44.2874948</RealTime>
+          <GameTime>00:01:36.3840000</GameTime>
+        </Time>
+        <Time id="12">
+          <RealTime>00:01:45.6285983</RealTime>
+          <GameTime>00:01:37.9680000</GameTime>
+        </Time>
+        <Time id="13">
+          <RealTime>00:01:56.8454758</RealTime>
+          <GameTime>00:01:48.3360000</GameTime>
+        </Time>
+        <Time id="14">
+          <RealTime>00:01:52.3629834</RealTime>
+          <GameTime>00:01:43.9840000</GameTime>
+        </Time>
+        <Time id="16">
+          <RealTime>00:01:43.7563545</RealTime>
+          <GameTime>00:01:35.9200000</GameTime>
+        </Time>
+        <Time id="17">
+          <RealTime>00:02:09.6599371</RealTime>
+          <GameTime>00:02:00.9600000</GameTime>
+        </Time>
+        <Time id="22">
+          <RealTime>00:01:45.5656381</RealTime>
+          <GameTime>00:01:37.6000000</GameTime>
+        </Time>
+        <Time id="27">
+          <RealTime>00:01:59.9968053</RealTime>
+          <GameTime>00:01:51.4080000</GameTime>
+        </Time>
+        <Time id="28">
+          <RealTime>00:01:46.8149910</RealTime>
+          <GameTime>00:01:37.7280000</GameTime>
+        </Time>
+        <Time id="32">
+          <RealTime>00:01:50.1732650</RealTime>
+          <GameTime>00:01:39.8560000</GameTime>
+        </Time>
+        <Time id="33">
+          <RealTime>00:01:40.8905799</RealTime>
+          <GameTime>00:01:32.9440000</GameTime>
+        </Time>
+      </SegmentHistory>
+    </Segment>
+    <Segment>
+      <Name>Golem de fer 4 (PT)</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:02:56.6791370</RealTime>
+        <GameTime>00:02:37.8560000</GameTime>
+      </BestSegmentTime>
+      <SegmentHistory>
+        <Time id="1">
+          <RealTime>00:03:33.5809523</RealTime>
+          <GameTime>00:03:13.2160000</GameTime>
+        </Time>
+        <Time id="2">
+          <RealTime>00:03:01.7360576</RealTime>
+          <GameTime>00:02:42.3680000</GameTime>
+        </Time>
+        <Time id="4">
+          <RealTime>00:03:32.2814134</RealTime>
+          <GameTime>00:03:11.5040000</GameTime>
+        </Time>
+        <Time id="5">
+          <RealTime>00:03:42.6717319</RealTime>
+          <GameTime>00:03:21.6000000</GameTime>
+        </Time>
+        <Time id="9">
+          <RealTime>00:04:27.8554220</RealTime>
+          <GameTime>00:04:03.0560000</GameTime>
+        </Time>
+        <Time id="12">
+          <RealTime>00:04:05.9715883</RealTime>
+          <GameTime>00:03:37.9040000</GameTime>
+        </Time>
+        <Time id="13">
+          <RealTime>00:03:02.4776406</RealTime>
+          <GameTime>00:02:43.5520000</GameTime>
+        </Time>
+        <Time id="14">
+          <RealTime>00:03:58.3663379</RealTime>
+          <GameTime>00:03:36.9440000</GameTime>
+        </Time>
+        <Time id="16">
+          <RealTime>00:03:43.6748670</RealTime>
+          <GameTime>00:03:22.6560000</GameTime>
+        </Time>
+        <Time id="17">
+          <RealTime>00:03:03.5104353</RealTime>
+          <GameTime>00:02:43.9680000</GameTime>
+        </Time>
+        <Time id="22">
+          <RealTime>00:03:05.2029173</RealTime>
+          <GameTime>00:02:45.7440000</GameTime>
+        </Time>
+        <Time id="27">
+          <RealTime>00:02:56.6791370</RealTime>
+          <GameTime>00:02:37.8560000</GameTime>
+        </Time>
+        <Time id="28">
+          <RealTime>00:03:54.0163629</RealTime>
+          <GameTime>00:03:32</GameTime>
+        </Time>
+        <Time id="32">
+          <RealTime>00:03:26.5847679</RealTime>
+          <GameTime>00:03:06.1600000</GameTime>
+        </Time>
+        <Time id="33">
+          <RealTime>00:03:29.9740263</RealTime>
+          <GameTime>00:03:10.4000000</GameTime>
+        </Time>
+      </SegmentHistory>
+    </Segment>
+    <Segment>
+      <Name>OS</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:08:59.8183292</RealTime>
+        <GameTime>00:08:13.1520000</GameTime>
+      </BestSegmentTime>
+      <SegmentHistory>
+        <Time id="1">
+          <RealTime>00:12:40.3002457</RealTime>
+          <GameTime>00:10:50.7200000</GameTime>
+        </Time>
+        <Time id="2">
+          <RealTime>00:09:09.5330691</RealTime>
+          <GameTime>00:08:29.2960000</GameTime>
+        </Time>
+        <Time id="4">
+          <RealTime>00:08:59.8183292</RealTime>
+          <GameTime>00:08:13.1520000</GameTime>
+        </Time>
+        <Time id="14">
+          <RealTime>00:09:27.8349649</RealTime>
+          <GameTime>00:08:28.4160000</GameTime>
+        </Time>
+        <Time id="17">
+          <RealTime>00:10:32.2381178</RealTime>
+          <GameTime>00:09:15.3600000</GameTime>
+        </Time>
+        <Time id="28">
+          <RealTime>00:12:58.8933736</RealTime>
+          <GameTime>00:11:24.2880000</GameTime>
+        </Time>
+        <Time id="32">
+          <RealTime>00:09:01.0537640</RealTime>
+          <GameTime>00:08:18.5760000</GameTime>
+        </Time>
+        <Time id="33">
+          <RealTime>00:10:59.3893288</RealTime>
+          <GameTime>00:09:43.8560000</GameTime>
+        </Time>
+      </SegmentHistory>
+    </Segment>
+    <Segment>
+      <Name>Démon Capra</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:02:11.1277665</RealTime>
+        <GameTime>00:01:50.3040000</GameTime>
+      </BestSegmentTime>
+      <SegmentHistory>
+        <Time id="2">
+          <RealTime>00:02:11.1277665</RealTime>
+          <GameTime>00:01:50.3040000</GameTime>
+        </Time>
+        <Time id="4">
+          <RealTime>00:02:30.7943549</RealTime>
+          <GameTime>00:02:09.5200000</GameTime>
+        </Time>
+        <Time id="28">
+          <RealTime>00:02:44.2387374</RealTime>
+          <GameTime>00:02:21.1840000</GameTime>
+        </Time>
+        <Time id="32">
+          <RealTime>00:04:27.8453111</RealTime>
+          <GameTime>00:03:52.1600000</GameTime>
+        </Time>
+        <Time id="33">
+          <RealTime>00:03:00.3364498</RealTime>
+          <GameTime>00:02:24.0480000</GameTime>
+        </Time>
+      </SegmentHistory>
+    </Segment>
+    <Segment>
+      <Name>Dragon Béant</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:02:48.2527622</RealTime>
+        <GameTime>00:02:38.7360000</GameTime>
+      </BestSegmentTime>
+      <SegmentHistory>
+        <Time id="2">
+          <RealTime>00:02:57.6480546</RealTime>
+          <GameTime>00:02:47.7600000</GameTime>
+        </Time>
+        <Time id="28">
+          <RealTime>00:03:00.3022864</RealTime>
+          <GameTime>00:02:50.3680000</GameTime>
+        </Time>
+        <Time id="32">
+          <RealTime>00:02:48.2527622</RealTime>
+          <GameTime>00:02:38.7360000</GameTime>
+        </Time>
+      </SegmentHistory>
+    </Segment>
+    <Segment>
+      <Name>Les Gargouilles</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:02:28.7066600</RealTime>
+        <GameTime>00:02:10.2240000</GameTime>
+      </BestSegmentTime>
+      <SegmentHistory>
+        <Time id="2">
+          <RealTime>00:03:16.9134007</RealTime>
+          <GameTime>00:02:57.6640000</GameTime>
+        </Time>
+        <Time id="28">
+          <RealTime>00:02:28.7066600</RealTime>
+          <GameTime>00:02:10.2240000</GameTime>
+        </Time>
+        <Time id="32">
+          <RealTime>00:02:43.3019776</RealTime>
+          <GameTime>00:02:31.1840000</GameTime>
+        </Time>
+      </SegmentHistory>
+    </Segment>
+    <Segment>
+      <Name>Démon errant</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:03:01.4517830</RealTime>
+        <GameTime>00:02:41.9680000</GameTime>
+      </BestSegmentTime>
+      <SegmentHistory>
+        <Time id="2">
+          <RealTime>00:03:01.4517830</RealTime>
+          <GameTime>00:02:44.9600000</GameTime>
+        </Time>
+        <Time id="28">
+          <RealTime>00:05:49.4914995</RealTime>
+          <GameTime>00:05:15.0080000</GameTime>
+        </Time>
+        <Time id="32">
+          <RealTime>00:03:04.7558066</RealTime>
+          <GameTime>00:02:41.9680000</GameTime>
+        </Time>
+      </SegmentHistory>
+    </Segment>
+    <Segment>
+      <Name>Quelaag</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:05:05.8541990</RealTime>
+        <GameTime>00:04:33.0560000</GameTime>
+      </BestSegmentTime>
+      <SegmentHistory>
+        <Time id="2">
+          <RealTime>00:05:05.8541990</RealTime>
+          <GameTime>00:04:33.0560000</GameTime>
+        </Time>
+        <Time id="28">
+          <RealTime>00:05:49.8548317</RealTime>
+          <GameTime>00:04:47.7440000</GameTime>
+        </Time>
+        <Time id="32">
+          <RealTime>00:05:20.4559233</RealTime>
+          <GameTime>00:04:35.0720000</GameTime>
+        </Time>
+      </SegmentHistory>
+    </Segment>
+    <Segment>
+      <Name>Gwendoline</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:01:31.3134195</RealTime>
+        <GameTime>00:01:20.8320000</GameTime>
+      </BestSegmentTime>
+      <SegmentHistory>
+        <Time id="2">
+          <RealTime>00:03:53.6235627</RealTime>
+          <GameTime>00:03:33.5040000</GameTime>
+        </Time>
+        <Time id="28">
+          <RealTime>00:01:31.3134195</RealTime>
+          <GameTime>00:01:20.8320000</GameTime>
+        </Time>
+        <Time id="32">
+          <RealTime>00:02:46.4652478</RealTime>
+          <GameTime>00:02:29.2320000</GameTime>
+        </Time>
+      </SegmentHistory>
+    </Segment>
+    <Segment>
+      <Name>Priscilla (1)</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:03:58.7741363</RealTime>
+        <GameTime>00:03:47.0560000</GameTime>
+      </BestSegmentTime>
+      <SegmentHistory>
+        <Time id="28">
+          <RealTime>00:04:47.1408386</RealTime>
+          <GameTime>00:04:33.5040000</GameTime>
+        </Time>
+        <Time id="32">
+          <RealTime>00:03:58.7741363</RealTime>
+          <GameTime>00:03:47.0560000</GameTime>
+        </Time>
+      </SegmentHistory>
+    </Segment>
+    <Segment>
+      <Name>Hydre (1)</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:05:50.5842198</RealTime>
+        <GameTime>00:05:17.1200000</GameTime>
+      </BestSegmentTime>
+      <SegmentHistory>
+        <Time id="28">
+          <RealTime>00:05:50.5842198</RealTime>
+          <GameTime>00:05:17.1200000</GameTime>
+        </Time>
+      </SegmentHistory>
+    </Segment>
+    <Segment>
+      <Name>Seath</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>SPA</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>Papillon</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>Guardien (5)</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>ArtoriASS</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>Manus</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>Kalameet (3)</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>Décharge inscestsance</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>Démon Pyrosage (2)</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>Humancentipede (1)</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>Foyer du Chaos</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>Vivevlevent</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>Nito</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>4 Rois (6)</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>Gwen</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+  </Segments>
+  <AutoSplitterSettings>
+    <MainViewModel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Version>1.8.4</Version>
+  <SelectedGame>DarkSouls1</SelectedGame>
+  <DarkSouls1ViewModel>
+    <StartAutomatically>true</StartAutomatically>
+    <SplitsViewModel>
+      <Splits>
+        <SplitTimingViewModel>
+          <TimingType>OnLoading</TimingType>
+          <Children>
+            <SplitTypeViewModel>
+              <SplitType>Boss</SplitType>
+              <Children>
+                <SplitViewModel>
+                  <Split xmlns:q1="SoulMemory.DarkSouls1" xsi:type="q1:Boss">OrnsteinAndSmough</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q2="SoulMemory.DarkSouls1" xsi:type="q2:Boss">CapraDemon</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q3="SoulMemory.DarkSouls1" xsi:type="q3:Boss">GapingDragon</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q4="SoulMemory.DarkSouls1" xsi:type="q4:Boss">BellGargoyles</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q5="SoulMemory.DarkSouls1" xsi:type="q5:Boss">AsylumDemon</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q6="SoulMemory.DarkSouls1" xsi:type="q6:Boss">StrayDemon</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q7="SoulMemory.DarkSouls1" xsi:type="q7:Boss">ChaosWitchQuelaag</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q8="SoulMemory.DarkSouls1" xsi:type="q8:Boss">CrossbreedPriscilla</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q9="SoulMemory.DarkSouls1" xsi:type="q9:Boss">SeathTheScaleless</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q10="SoulMemory.DarkSouls1" xsi:type="q10:Boss">GreatGreyWolfSif</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q11="SoulMemory.DarkSouls1" xsi:type="q11:Boss">MoonlightButterfly</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q12="SoulMemory.DarkSouls1" xsi:type="q12:Boss">ManusFatherOfTheAbyss</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q13="SoulMemory.DarkSouls1" xsi:type="q13:Boss">BlackDragonKalameet</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q14="SoulMemory.DarkSouls1" xsi:type="q14:Boss">CeaselessDischarge</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q15="SoulMemory.DarkSouls1" xsi:type="q15:Boss">BedOfChaos</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q16="SoulMemory.DarkSouls1" xsi:type="q16:Boss">Nito</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q17="SoulMemory.DarkSouls1" xsi:type="q17:Boss">FourKings</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q18="SoulMemory.DarkSouls1" xsi:type="q18:Boss">GwynLordOfCinder</Split>
+                </SplitViewModel>
+              </Children>
+            </SplitTypeViewModel>
+            <SplitTypeViewModel>
+              <SplitType>Item</SplitType>
+              <Children>
+                <SplitViewModel>
+                  <Split xmlns:q19="DarkSouls1" xsi:type="q19:ItemState">
+                    <q19:ItemType>RedTearstoneRing</q19:ItemType>
+                  </Split>
+                </SplitViewModel>
+              </Children>
+            </SplitTypeViewModel>
+          </Children>
+        </SplitTimingViewModel>
+        <SplitTimingViewModel>
+          <TimingType>Immediate</TimingType>
+          <Children>
+            <SplitTypeViewModel>
+              <SplitType>Boss</SplitType>
+              <Children>
+                <SplitViewModel>
+                  <Split xmlns:q20="SoulMemory.DarkSouls1" xsi:type="q20:Boss">TaurusDemon</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q21="SoulMemory.DarkSouls1" xsi:type="q21:Boss">DarkSunGwyndolindolin</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q22="SoulMemory.DarkSouls1" xsi:type="q22:Boss">SanctuaryGuardian</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q23="SoulMemory.DarkSouls1" xsi:type="q23:Boss">ArtoriasTheAbysswalker</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q24="SoulMemory.DarkSouls1" xsi:type="q24:Boss">DemonFiresage</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q25="SoulMemory.DarkSouls1" xsi:type="q25:Boss">CentipedeDemon</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q26="SoulMemory.DarkSouls1" xsi:type="q26:Boss">Pinwheel</Split>
+                </SplitViewModel>
+                <SplitViewModel>
+                  <Split xmlns:q27="SoulMemory.DarkSouls1" xsi:type="q27:Boss">IronGolem</Split>
+                </SplitViewModel>
+              </Children>
+            </SplitTypeViewModel>
+            <SplitTypeViewModel>
+              <SplitType>Item</SplitType>
+              <Children>
+                <SplitViewModel>
+                  <Split xmlns:q28="DarkSouls1" xsi:type="q28:ItemState">
+                    <q28:ItemType>DuskCrownRing</q28:ItemType>
+                  </Split>
+                </SplitViewModel>
+              </Children>
+            </SplitTypeViewModel>
+          </Children>
+        </SplitTimingViewModel>
+      </Splits>
+    </SplitsViewModel>
+    <ResetInventoryIndices>false</ResetInventoryIndices>
+    <DropModType>None</DropModType>
+  </DarkSouls1ViewModel>
+  <DarkSouls2ViewModel>
+    <StartAutomatically>true</StartAutomatically>
+    <Splits />
+  </DarkSouls2ViewModel>
+  <DarkSouls3ViewModel>
+    <StartAutomatically>true</StartAutomatically>
+    <SplitsViewModel>
+      <Splits />
+    </SplitsViewModel>
+    <LockIgtToZero>false</LockIgtToZero>
+  </DarkSouls3ViewModel>
+  <SekiroViewModel>
+    <StartAutomatically>true</StartAutomatically>
+    <SplitsViewModel>
+      <Splits />
+    </SplitsViewModel>
+    <OverwriteIgtOnStart>false</OverwriteIgtOnStart>
+  </SekiroViewModel>
+  <EldenRingViewModel>
+    <StartAutomatically>true</StartAutomatically>
+    <LockIgtToZero>false</LockIgtToZero>
+    <EnabledRemoveSplit>false</EnabledRemoveSplit>
+    <Splits />
+  </EldenRingViewModel>
+  <ArmoredCore6ViewModel>
+    <StartAutomatically>true</StartAutomatically>
+    <SplitsViewModel>
+      <Splits />
+    </SplitsViewModel>
+  </ArmoredCore6ViewModel>
+  <FlagTrackerViewModel>
+    <EventFlagCategories />
+    <DisplayMode>Percentage</DisplayMode>
+    <WindowWidth>800</WindowWidth>
+    <WindowHeight>600</WindowHeight>
+    <InputColumnWidth>400</InputColumnWidth>
+    <CategoryPercentagesRowHeight>300</CategoryPercentagesRowHeight>
+    <CategoryPercentageFontSize>30</CategoryPercentageFontSize>
+    <TotalPercentageFontSize>60</TotalPercentageFontSize>
+    <BackgroundColor>
+      <A>255</A>
+      <R>255</R>
+      <G>255</G>
+      <B>255</B>
+      <ScA>1</ScA>
+      <ScR>1</ScR>
+      <ScG>1</ScG>
+      <ScB>1</ScB>
+    </BackgroundColor>
+    <TextColor>
+      <A>255</A>
+      <R>0</R>
+      <G>0</G>
+      <B>0</B>
+      <ScA>1</ScA>
+      <ScR>0</ScR>
+      <ScG>0</ScG>
+      <ScB>0</ScB>
+    </TextColor>
+    <FlagsPerFrame>10</FlagsPerFrame>
+  </FlagTrackerViewModel>
+  <IgnoreProcessNotRunningErrors>true</IgnoreProcessNotRunningErrors>
+</MainViewModel>
+  </AutoSplitterSettings>
+</Run>
